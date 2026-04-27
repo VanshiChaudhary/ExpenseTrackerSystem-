@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [],
+    "java.project.referencedLibraries": [
+        "lib\\jcommon-1.0.23-javadoc.jar",
+        "lib\\jfreechart-1.5.3.jar",
+        "c:\\Users\\hp\\Desktop\\ExpenseTrackerSystem\\lib\\mysql-connector-j-9.7.0.jar"
+    ]
+}
